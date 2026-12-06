@@ -1,0 +1,33 @@
+# Idee Fake_Fortune_Teller
+
+-- DLLs
+* SystemBox
+* Beep
+
+--5 Funktionen
+* ReadFile
+* ReadSentences into ARRAY -> ReadFile
+* ReadNounces into ARRAY -> ReadFile
+* Randomize
+* CallBox
+
+--5 lokale Variablen
+* Length_Array_Read_sentences
+* Length_Array_Read_Nounces
+* Randomize_Counter1
+* Randomize_Counter2
+* State_Messagebox - Was shown or not
+
+--1 statische lokale Variable
+* static MessageBox Counter
+
+--1 Array
+* ReadeSentences
+* ReadNounces
+
+--1 struct
+* sentence
+* noun
+* sentenceIndex
+* nounindex
+
